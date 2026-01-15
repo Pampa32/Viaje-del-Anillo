@@ -1,0 +1,50 @@
+
+
+1-Bolsón cerrado: x: 524, y: 232
+
+2-Hacia el camino del este: x: 584, y: 226 
+
+3-Bree:  x: 663, y: 237
+
+4-Amon Sul: 746, y: 204
+
+5-Rivendel :  x: 984, y: 212
+
+6- Puertas de Moria:  x: 979, y: 391 
+
+7-Caras Galadhon: x: 1075, y: 465
+
+9-El gran Anduin: x: 1196, y: 572
+
+10-Amon Hen: x: 1209, y: 714
+
+12-Los Pantanos de la Muerte: x: 1300, y: 753
+
+13-El Morannon (Puerta Negra): x: 1369, y: 756
+
+14-Henneth Annûn: x: 1344, y: 805
+
+16-Minas Morgul:x: 1349, y: 874
+
+17-Cirith Ungol:x: 1388, y: 852
+
+19-La Grieta del Destino:  x: 1440, y: 830
+
+20-Rescate por las Águilas: x: 1396, y: 742
+
+21-Curación en Minas Tirith: x: 1325, y: 876
+
+22-Gondor: x: 1141, y: 849
+
+23-Isengard:  x: 883, y: 627
+
+24-Rivendel: x: 993, y: 223
+
+25-Bree: x: 672, y: 234
+
+26-La Comarca: x: 562, y: 234
+
+27-Los Puertos Grises:  x: 356, y: 226
+
+
+

@@ -1,0 +1,2487 @@
+[
+  {
+    "id": 1,
+    "acto": "La Comarca",
+    "titulo": "Bolsón Cerrado",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 0,
+    "diaDeViaje": 1,
+    "capitulo": "Libro I · Hito 001",
+    "textoCorto": "Bolsón Cerrado: lo pequeño que parece eterno.",
+    "textoLargo": "En torno a Bolsón Cerrado se condensa una idea simple: seguir. El confort aquí es una tentación: quedarse sería fácil. Hay dudas, pero también una terquedad noble que empuja. Todo parece demasiado quieto. Desde aquí, la marcha se vuelve más seria, más interior. Es un segundo en que el Anillo pesa el doble.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/1.jpeg"
+  },
+  {
+    "id": 2,
+    "acto": "La Comarca",
+    "titulo": "La fiesta de Bilbo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 14,
+    "diaDeViaje": 2,
+    "capitulo": "Libro I · Hito 002",
+    "textoCorto": "La fiesta de Bilbo: lo pequeño que parece eterno.",
+    "textoLargo": "La fiesta de Bilbo no es solo un punto en el mapa: es un cambio de ritmo. Hay dudas, pero también una terquedad noble que empuja. Todo tiene la calidez de lo conocido… y por eso cuesta soltarlo. Hay humo en el horizonte. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un plato vacío y una decisión llena.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/2.jpeg"
+  },
+  {
+    "id": 3,
+    "acto": "La Comarca",
+    "titulo": "La herencia del Anillo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 27,
+    "diaDeViaje": 2,
+    "capitulo": "Libro I · Hito 003",
+    "textoCorto": "La herencia del Anillo",
+    "textoLargo": "La herencia del Anillo suena a pausa, pero trae consecuencias. El miedo no grita; se instala. Las risas son reales, pero la sombra también lo es. Hay humo en el horizonte. Desde aquí, la marcha se vuelve más seria, más interior. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una puerta que se cierra sin hacer ruido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/3.png"
+  },
+  {
+    "id": 4,
+    "acto": "La Comarca",
+    "titulo": "El plan de partir",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 41,
+    "diaDeViaje": 3,
+    "capitulo": "Libro I · Hito 004",
+    "textoCorto": "El plan de partir",
+    "textoLargo": "El confort aquí es una tentación: quedarse sería fácil. En El plan de partir, el aire sabe a tierra mojada. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Y así, el paso siguiente ya no será igual. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es un trozo de mundo que se resiste.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/4.jpeg"
+  },
+  {
+    "id": 5,
+    "acto": "La Comarca",
+    "titulo": "Del agua al bosque",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 55,
+    "diaDeViaje": 3,
+    "capitulo": "Libro I · Hito 005",
+    "textoCorto": "Del agua al bosque",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; Del agua al bosque es uno de ellos. Las colinas huelen a hierba recién cortada y a chimeneas encendidas. Las sombras son más largas de lo normal. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un juramento que se renueva sin palabras.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 6,
+    "acto": "La Comarca",
+    "titulo": "Hacia el Camino del Este",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 68,
+    "diaDeViaje": 4,
+    "capitulo": "Libro I · Hito 006",
+    "textoCorto": "Hacia el Camino del Este",
+    "textoLargo": "Las risas son reales, pero la sombra también lo es. En Hacia el Camino del Este, el silencio se rompe con un pájaro que sale disparado. La esperanza aquí no es optimismo, es obstinación. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un trozo de mundo que se resiste.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 7,
+    "acto": "La Comarca",
+    "titulo": "Caminos de Bywater",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 82,
+    "diaDeViaje": 4,
+    "capitulo": "Libro I · Hito 007",
+    "textoCorto": "Caminos de Bywater",
+    "textoLargo": "En torno a Caminos de Bywater se condensa una idea simple: seguir. Las colinas huelen a hierba recién cortada y a chimeneas encendidas. Hay dudas, pero también una terquedad noble que empuja. El aire sabe a tierra mojada. Desde aquí, la marcha se vuelve más seria, más interior. Es una piedra blanca entre tanta ceniza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/7.jpeg"
+  },
+  {
+    "id": 8,
+    "acto": "La Comarca",
+    "titulo": "Noche en el Bosque",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 96,
+    "diaDeViaje": 5,
+    "capitulo": "Libro I · Hito 008",
+    "textoCorto": "Noche en el Bosque",
+    "textoLargo": "En Noche en el Bosque, lo cotidiano y lo legendario se rozan sin pedir permiso. El confort aquí es una tentación: quedarse sería fácil. Hay humo en el horizonte. Sam se aferra a lo simple: comida, fuego, una promesa. Desde aquí, la marcha se vuelve más seria, más interior. Es un espejo donde se ve la duda.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 9,
+    "acto": "La Comarca",
+    "titulo": "Los Jinetes Negros",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 109,
+    "diaDeViaje": 6,
+    "capitulo": "Libro I · Hito 009",
+    "textoCorto": "Los Jinetes Negros.",
+    "textoLargo": "Las risas son reales, pero la sombra también lo es. En Los Jinetes Negros, las sombras son más largas de lo normal. La esperanza aquí no es optimismo, es obstinación. La presencia de los Jinetes Negros no siempre se ve; a veces solo se siente como frío en la nuca. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un rumor que se vuelve certeza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/9.jpeg"
+  },
+  {
+    "id": 10,
+    "acto": "La Comarca",
+    "titulo": "El hongo y el miedo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 123,
+    "diaDeViaje": 6,
+    "capitulo": "Libro I · Hito 010",
+    "textoCorto": "El hongo y el miedo",
+    "textoLargo": "En El hongo y el miedo, el mundo cambia de escala. El miedo no grita; se instala. Todo tiene la calidez de lo conocido… y por eso cuesta soltarlo. El silencio se rompe con un pájaro que sale disparado. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un nudo en la cuerda de la voluntad.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 11,
+    "acto": "La Comarca",
+    "titulo": "El cruce del Brandivino",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 137,
+    "diaDeViaje": 7,
+    "capitulo": "Libro I · Hito 011",
+    "textoCorto": "El cruce del Brandivino",
+    "textoLargo": "El confort aquí es una tentación: quedarse sería fácil. En El cruce del Brandivino, se escucha agua a lo lejos, aunque no se ve. Hay dudas, pero también una terquedad noble que empuja. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una senda que pide humildad.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 12,
+    "acto": "La Comarca",
+    "titulo": "La Casa de Crickhollow",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 151,
+    "diaDeViaje": 7,
+    "capitulo": "Libro I · Hito 012",
+    "textoCorto": "La Casa de Crickhollow",
+    "textoLargo": "En La Casa de Crickhollow se nota por primera vez que la historia ya está en marcha. Todo tiene la calidez de lo conocido… y por eso cuesta soltarlo. Todo parece demasiado quieto. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una advertencia escrita en el paisaje.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 13,
+    "acto": "La Comarca",
+    "titulo": "El Viejo Bosque (entrada)",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 164,
+    "diaDeViaje": 8,
+    "capitulo": "Libro I · Hito 013",
+    "textoCorto": "El Viejo Bosque (entrada)",
+    "textoLargo": "El Viejo Bosque (entrada) no es solo un punto en el mapa: es un cambio de ritmo. Hay dudas, pero también una terquedad noble que empuja. Las risas son reales, pero la sombra también lo es. Todo parece demasiado quieto. Y así, el paso siguiente ya no será igual. Es un espejo donde se ve la duda.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/13.png"
+  },
+  {
+    "id": 14,
+    "acto": "La Comarca",
+    "titulo": "Entre árboles susurrantes",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 178,
+    "diaDeViaje": 9,
+    "capitulo": "Libro I · Hito 014",
+    "textoCorto": "Entre árboles susurrantes",
+    "textoLargo": "En torno a Entre árboles susurrantes se condensa una idea simple: seguir. Las risas son reales, pero la sombra también lo es. Hay dudas, pero también una terquedad noble que empuja. Se escucha agua a lo lejos, aunque no se ve. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una página doblada en el libro del viaje.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 15,
+    "acto": "La Comarca",
+    "titulo": "La senda perdida",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 192,
+    "diaDeViaje": 9,
+    "capitulo": "Libro I · Hito 015",
+    "textoCorto": "La senda perdida",
+    "textoLargo": "En La senda perdida se nota por primera vez que la historia ya está en marcha. Las risas son reales, pero la sombra también lo es. Todo parece demasiado quieto. La esperanza aquí no es optimismo, es obstinación. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es el tipo de sitio que se recuerda por el sonido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 16,
+    "acto": "La Comarca",
+    "titulo": "Tom Bombadil",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 205,
+    "diaDeViaje": 10,
+    "capitulo": "Libro I · Hito 016",
+    "textoCorto": "Tom Bombadil",
+    "textoLargo": "Tom Bombadil suena a pausa, pero trae consecuencias. Todo tiene la calidez de lo conocido… y por eso cuesta soltarlo. El silencio se rompe con un pájaro que sale disparado. Un canto extraño rompe la lógica del miedo: hay fuerzas que no obedecen al Anillo ni a la Sombra. Hay dudas, pero también una terquedad noble que empuja. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una mano invisible empujando hacia adelante.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/16.jpeg"
+  },
+  {
+    "id": 17,
+    "acto": "La Comarca",
+    "titulo": "La Casa bajo la colina",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 219,
+    "diaDeViaje": 10,
+    "capitulo": "Libro I · Hito 017",
+    "textoCorto": "La Casa bajo la colina",
+    "textoLargo": "Todo tiene la calidez de lo conocido… y por eso cuesta soltarlo. En La Casa bajo la colina, el silencio se rompe con un pájaro que sale disparado. El miedo no grita; se instala. El camino sigue, pero la mirada con la que se mira el camino ya es otra. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es un recordatorio de que el hogar también cambia.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 18,
+    "acto": "La Comarca",
+    "titulo": "Niebla en los Túmulos",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 233,
+    "diaDeViaje": 11,
+    "capitulo": "Libro I · Hito 018",
+    "textoCorto": "Niebla en los Túmulos",
+    "textoLargo": "En Niebla en los Túmulos, lo cotidiano y lo legendario se rozan sin pedir permiso. Hay dudas, pero también una terquedad noble que empuja. El confort aquí es una tentación: quedarse sería fácil. Hay humo en el horizonte. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una sombra que aprende tu olor.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/18.jpeg"
+  },
+  {
+    "id": 19,
+    "acto": "La Comarca",
+    "titulo": "Huida de los Tumularios",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 246,
+    "diaDeViaje": 11,
+    "capitulo": "Libro I · Hito 019",
+    "textoCorto": "Huida de los Tumularios",
+    "textoLargo": "En Huida de los Tumularios, el mundo cambia de escala. Las colinas huelen a hierba recién cortada y a chimeneas encendidas. Un olor metálico, casi imperceptible, se cuela en la escena. Sam se aferra a lo simple: comida, fuego, una promesa. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una mano invisible empujando hacia adelante.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 20,
+    "acto": "La Comarca",
+    "titulo": "El Camino a Bree",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 260,
+    "diaDeViaje": 12,
+    "capitulo": "Libro I · Hito 020",
+    "textoCorto": "El Camino a Bree",
+    "textoLargo": "En El Camino a Bree se nota por primera vez que la historia ya está en marcha. Las risas son reales, pero la sombra también lo es. El suelo cruje bajo los pies como si protestara. Una posada puede ser refugio o trampa; aquí, las miradas pesan tanto como las palabras. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una línea recta que el mundo intenta torcer.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 21,
+    "acto": "Eriador",
+    "titulo": "Bree: El Póney Pisador",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 260,
+    "diaDeViaje": 13,
+    "capitulo": "Libro I · Hito 021",
+    "textoCorto": "Bree: El Póney Pisador",
+    "textoLargo": "En torno a Bree: El Póney Pisador se condensa una idea simple: seguir. Las sendas se vuelven inciertas y la noche empieza a mandar. Una posada puede ser refugio o trampa; aquí, las miradas pesan tanto como las palabras. El miedo no grita; se instala. Hay humo en el horizonte. Este hito no promete seguridad: promete sentido. Es un mapa que se vuelve real.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/21.jpeg"
+  },
+  {
+    "id": 22,
+    "acto": "Eriador",
+    "titulo": "Encuentro con Trancos",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 288,
+    "diaDeViaje": 14,
+    "capitulo": "Libro I · Hito 022",
+    "textoCorto": "Encuentro con Trancos",
+    "textoLargo": "En torno a Encuentro con Trancos se condensa una idea simple: seguir. Las sendas se vuelven inciertas y la noche empieza a mandar. Sam se aferra a lo simple: comida, fuego, una promesa. El silencio se rompe con un pájaro que sale disparado. Y así, el paso siguiente ya no será igual. Es un silencio con nombre propio.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/22.jpeg"
+  },
+  {
+    "id": 23,
+    "acto": "Eriador",
+    "titulo": "Sombras en Bree",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 317,
+    "diaDeViaje": 14,
+    "capitulo": "Libro I · Hito 023",
+    "textoCorto": "Sombras en Bree",
+    "textoLargo": "En Sombras en Bree, el mundo cambia de escala. Cada piedra vieja sugiere historias que nadie recuerda bien. Un olor metálico, casi imperceptible, se cuela en la escena. Una posada puede ser refugio o trampa; aquí, las miradas pesan tanto como las palabras. Sam se aferra a lo simple: comida, fuego, una promesa. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un espejo donde se ve la duda.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 24,
+    "acto": "Eriador",
+    "titulo": "Salida nocturna",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 345,
+    "diaDeViaje": 15,
+    "capitulo": "Libro I · Hito 024",
+    "textoCorto": "Salida nocturna",
+    "textoLargo": "En Salida nocturna, lo cotidiano y lo legendario se rozan sin pedir permiso. La esperanza aquí no es optimismo, es obstinación. Las sendas se vuelven inciertas y la noche empieza a mandar. Todo parece demasiado quieto. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una puntada en la tela del destino.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 25,
+    "acto": "Eriador",
+    "titulo": "Combe y el silencio",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 373,
+    "diaDeViaje": 16,
+    "capitulo": "Libro I · Hito 025",
+    "textoCorto": "Combe y el silencio",
+    "textoLargo": "Combe y el silencio suena a pausa, pero trae consecuencias. Cada piedra vieja sugiere historias que nadie recuerda bien. Las sombras son más largas de lo normal. Hay dudas, pero también una terquedad noble que empuja. Desde aquí, la marcha se vuelve más seria, más interior. Es un tramo donde la risa suena extraña.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 26,
+    "acto": "Eriador",
+    "titulo": "La colina de Amon Sûl (Weathertop)",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 402,
+    "diaDeViaje": 16,
+    "capitulo": "Libro I · Hito 026",
+    "textoCorto": "La colina de Amon Sûl (Weathertop)",
+    "textoLargo": "La colina de Amon Sûl (Weathertop) suena a pausa, pero trae consecuencias. La esperanza aquí no es optimismo, es obstinación. Las sendas se vuelven inciertas y la noche empieza a mandar. En la altura, el pasado golpea: ruinas, viento y un presentimiento que corta. Las sombras son más largas de lo normal. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un espejo donde se ve la duda.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/26.jpeg"
+  },
+  {
+    "id": 27,
+    "acto": "Eriador",
+    "titulo": "Ataque de los Nazgûl",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 430,
+    "diaDeViaje": 17,
+    "capitulo": "Libro I · Hito 027",
+    "textoCorto": "Ataque de los Nazgûl",
+    "textoLargo": "Si el viaje tuviera una respiración, Ataque de los Nazgûl sería una inhalación profunda. Sam se aferra a lo simple: comida, fuego, una promesa. Cada piedra vieja sugiere historias que nadie recuerda bien. La presencia de los Jinetes Negros no siempre se ve; a veces solo se siente como frío en la nuca. Se escucha agua a lo lejos, aunque no se ve. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una advertencia escrita en el paisaje.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/27.jpeg"
+  },
+  {
+    "id": 28,
+    "acto": "Eriador",
+    "titulo": "Herida del Morgul",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 458,
+    "diaDeViaje": 17,
+    "capitulo": "Libro I · Hito 028",
+    "textoCorto": "Herida del Morgul",
+    "textoLargo": "En Herida del Morgul, lo cotidiano y lo legendario se rozan sin pedir permiso. El miedo no grita; se instala. Las sendas se vuelven inciertas y la noche empieza a mandar. Todo parece demasiado quieto. Desde aquí, la marcha se vuelve más seria, más interior. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una fogata breve en mitad de una noche larga.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 29,
+    "acto": "Eriador",
+    "titulo": "Hacia el Pantano de Midgewater",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 487,
+    "diaDeViaje": 18,
+    "capitulo": "Libro I · Hito 029",
+    "textoCorto": "Hacia el Pantano de Midgewater",
+    "textoLargo": "Si el viaje tuviera una respiración, Hacia el Pantano de Midgewater sería una inhalación profunda. Las sendas se vuelven inciertas y la noche empieza a mandar. Un olor metálico, casi imperceptible, se cuela en la escena. La esperanza aquí no es optimismo, es obstinación. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un lugar donde las mentiras duran poco.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 30,
+    "acto": "Eriador",
+    "titulo": "Los Montículos de los Túmulos (lejos)",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 515,
+    "diaDeViaje": 19,
+    "capitulo": "Libro I · Hito 030",
+    "textoCorto": "Los Montículos de los Túmulos (lejos)",
+    "textoLargo": "En torno a Los Montículos de los Túmulos (lejos) se condensa una idea simple: seguir. Las posadas y los cruces de caminos parecen islas en un mar de páramos. Hay dudas, pero también una terquedad noble que empuja. El suelo cruje bajo los pies como si protestara. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una esquina desde la que se ve la guerra venir.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 31,
+    "acto": "Eriador",
+    "titulo": "Niebla y antorchas",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 543,
+    "diaDeViaje": 19,
+    "capitulo": "Libro I · Hito 031",
+    "textoCorto": "Niebla y antorchas",
+    "textoLargo": "Las sendas se vuelven inciertas y la noche empieza a mandar. En Niebla y antorchas, el silencio se rompe con un pájaro que sale disparado. La esperanza aquí no es optimismo, es obstinación. Desde aquí, la marcha se vuelve más seria, más interior. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una brújula que apunta al deber.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 32,
+    "acto": "Eriador",
+    "titulo": "El Último Puente",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 572,
+    "diaDeViaje": 20,
+    "capitulo": "Libro I · Hito 032",
+    "textoCorto": "El Último Puente",
+    "textoLargo": "En El Último Puente, el mundo cambia de escala. Las posadas y los cruces de caminos parecen islas en un mar de páramos. Hay humo en el horizonte. Sam se aferra a lo simple: comida, fuego, una promesa. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una puerta que se cierra sin hacer ruido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/32.jpeg"
+  },
+  {
+    "id": 33,
+    "acto": "Eriador",
+    "titulo": "Rastreadores en la noche",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 600,
+    "diaDeViaje": 20,
+    "capitulo": "Libro I · Hito 033",
+    "textoCorto": "Rastreadores en la noche",
+    "textoLargo": "En Rastreadores en la noche se nota por primera vez que la historia ya está en marcha. La esperanza aquí no es optimismo, es obstinación. Las sendas se vuelven inciertas y la noche empieza a mandar. Un olor metálico, casi imperceptible, se cuela en la escena. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un recordatorio de que el peligro aprende rápido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 34,
+    "acto": "Eriador",
+    "titulo": "Cardolan y ruinas",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 628,
+    "diaDeViaje": 21,
+    "capitulo": "Libro I · Hito 034",
+    "textoCorto": "Cardolan y ruinas",
+    "textoLargo": "Las sendas se vuelven inciertas y la noche empieza a mandar. En Cardolan y ruinas, todo parece demasiado quieto. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es un lugar donde el pan sabe distinto.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 35,
+    "acto": "Eriador",
+    "titulo": "Las Quebradas",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 657,
+    "diaDeViaje": 22,
+    "capitulo": "Libro I · Hito 035",
+    "textoCorto": "Las Quebradas",
+    "textoLargo": "En torno a Las Quebradas se condensa una idea simple: seguir. Las sendas se vuelven inciertas y la noche empieza a mandar. El miedo no grita; se instala. El suelo cruje bajo los pies como si protestara. Y así, el paso siguiente ya no será igual. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es un trozo de mundo que se resiste.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 36,
+    "acto": "Eriador",
+    "titulo": "Refugio improvisado",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 685,
+    "diaDeViaje": 22,
+    "capitulo": "Libro I · Hito 036",
+    "textoCorto": "Refugio improvisado",
+    "textoLargo": "Refugio improvisado no es solo un punto en el mapa: es un cambio de ritmo. Cada piedra vieja sugiere historias que nadie recuerda bien. El aire sabe a tierra mojada. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Y así, el paso siguiente ya no será igual. Es un juramento que se renueva sin palabras.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 37,
+    "acto": "Eriador",
+    "titulo": "Los Trolls de antaño",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 713,
+    "diaDeViaje": 23,
+    "capitulo": "Libro I · Hito 037",
+    "textoCorto": "Los Trolls de antaño",
+    "textoLargo": "Las posadas y los cruces de caminos parecen islas en un mar de páramos. En Los Trolls de antaño, todo parece demasiado quieto. Hay dudas, pero también una terquedad noble que empuja. Desde aquí, la marcha se vuelve más seria, más interior. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una despedida camuflada de avance.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/37.jpeg"
+  },
+  {
+    "id": 38,
+    "acto": "Eriador",
+    "titulo": "Rivendel en la distancia",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 742,
+    "diaDeViaje": 24,
+    "capitulo": "Libro I · Hito 038",
+    "textoCorto": "Rivendel en la distancia",
+    "textoLargo": "Cada piedra vieja sugiere historias que nadie recuerda bien. En Rivendel en la distancia, hay humo en el horizonte. La esperanza aquí no es optimismo, es obstinación. Entre canciones élficas y relatos antiguos, el destino se decide alrededor de una mesa. Y así, el paso siguiente ya no será igual. Es una pregunta sin respuesta inmediata.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 39,
+    "acto": "Eriador",
+    "titulo": "El Brujo se acerca",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 770,
+    "diaDeViaje": 24,
+    "capitulo": "Libro I · Hito 039",
+    "textoCorto": "El Brujo se acerca",
+    "textoLargo": "En torno a El Brujo se acerca se condensa una idea simple: seguir. Las sendas se vuelven inciertas y la noche empieza a mandar. Sam se aferra a lo simple: comida, fuego, una promesa. El silencio se rompe con un pájaro que sale disparado. Desde aquí, la marcha se vuelve más seria, más interior. Es una página doblada en el libro del viaje.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 40,
+    "acto": "Eriador",
+    "titulo": "Encuentro con Glorfindel",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 798,
+    "diaDeViaje": 25,
+    "capitulo": "Libro I · Hito 040",
+    "textoCorto": "Encuentro con Glorfindel",
+    "textoLargo": "Encuentro con Glorfindel llega con el tipo de silencio que anuncia problemas. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Cada piedra vieja sugiere historias que nadie recuerda bien. Las sombras son más largas de lo normal. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una calma que no se fía.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/40.jpeg"
+  },
+  {
+    "id": 41,
+    "acto": "Eriador",
+    "titulo": "Carrera hacia el Vado",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 827,
+    "diaDeViaje": 26,
+    "capitulo": "Libro I · Hito 041",
+    "textoCorto": "Carrera hacia el Vado",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; Carrera hacia el Vado es uno de ellos. Hay dudas, pero también una terquedad noble que empuja. Cada piedra vieja sugiere historias que nadie recuerda bien. Hay humo en el horizonte. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una advertencia escrita en el paisaje.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 42,
+    "acto": "Eriador",
+    "titulo": "El Vado del Bruinen",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 855,
+    "diaDeViaje": 26,
+    "capitulo": "Libro I · Hito 042",
+    "textoCorto": "El Vado del Bruinen ",
+    "textoLargo": "Si el viaje tuviera una respiración, El Vado del Bruinen sería una inhalación profunda. El viento trae nombres antiguos y advertencias. Hay humo en el horizonte. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Este hito no promete seguridad: promete sentido. Es un paso medido sobre hielo fino.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 43,
+    "acto": "Eriador",
+    "titulo": "Las aguas se alzan",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 883,
+    "diaDeViaje": 27,
+    "capitulo": "Libro I · Hito 043",
+    "textoCorto": "Las aguas se alzan ",
+    "textoLargo": "En torno a Las aguas se alzan se condensa una idea simple: seguir. Las sendas se vuelven inciertas y la noche empieza a mandar. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Hay humo en el horizonte. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un hilo de luz que se tensa.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Trancos"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 44,
+    "acto": "Eriador",
+    "titulo": "Despertar en Rivendel",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 912,
+    "diaDeViaje": 27,
+    "capitulo": "Libro I · Hito 044",
+    "textoCorto": "Despertar en Rivendel ",
+    "textoLargo": "En Despertar en Rivendel, el mundo cambia de escala. Sam se aferra a lo simple: comida, fuego, una promesa. El viento trae nombres antiguos y advertencias. Entre canciones élficas y relatos antiguos, el destino se decide alrededor de una mesa. Hay humo en el horizonte. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un recordatorio de que el peligro aprende rápido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": " /viaje-del-anillo/assets/images/actos/44.jpeg"
+  },
+  {
+    "id": 45,
+    "acto": "Eriador",
+    "titulo": "Curación y reposo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 940,
+    "diaDeViaje": 28,
+    "capitulo": "Libro I · Hito 045",
+    "textoCorto": "Curación y reposo ",
+    "textoLargo": "Las sendas se vuelven inciertas y la noche empieza a mandar. En Curación y reposo, el aire sabe a tierra mojada. Hay dudas, pero también una terquedad noble que empuja. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es un latido lento de la Tierra Media.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 46,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "El Consejo de Elrond",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 940,
+    "diaDeViaje": 29,
+    "capitulo": "Libro II · Hito 046",
+    "textoCorto": "El Consejo de Elrond ",
+    "textoLargo": "El Consejo de Elrond suena a pausa, pero trae consecuencias. La esperanza aquí no es optimismo, es obstinación. Entre pasos de roca y nieve, la compañía aprende a depender de los demás. El aire sabe a tierra mojada. Y así, el paso siguiente ya no será igual. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es una luz pequeña contra mucha noche.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/46.jpeg"
+  },
+  {
+    "id": 47,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "La Comunidad del Anillo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 959,
+    "diaDeViaje": 32,
+    "capitulo": "Libro II · Hito 047",
+    "textoCorto": "La Comunidad del Anillo ",
+    "textoLargo": "Si el viaje tuviera una respiración, La Comunidad del Anillo sería una inhalación profunda. Sam se aferra a lo simple: comida, fuego, una promesa. El refugio tiene música y memoria, pero la urgencia no desaparece. Hay humo en el horizonte. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un juramento que se renueva sin palabras.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 48,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Preparativos en Rivendel",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 979,
+    "diaDeViaje": 35,
+    "capitulo": "Libro II · Hito 048",
+    "textoCorto": "Preparativos en Rivendel ",
+    "textoLargo": "En Preparativos en Rivendel se nota por primera vez que la historia ya está en marcha. El refugio tiene música y memoria, pero la urgencia no desaparece. Hay humo en el horizonte. Entre canciones élficas y relatos antiguos, el destino se decide alrededor de una mesa. Hay dudas, pero también una terquedad noble que empuja. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una piedra blanca entre tanta ceniza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 49,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Partida (25 de diciembre)",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 998,
+    "diaDeViaje": 39,
+    "capitulo": "Libro II · Hito 049",
+    "textoCorto": "Partida (25 de diciembre) ",
+    "textoLargo": "Las decisiones aquí son de las que cambian a una persona. En Partida (25 de diciembre), hay humo en el horizonte. Hay dudas, pero también una terquedad noble que empuja. Y así, el paso siguiente ya no será igual. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un plato vacío y una decisión llena.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 50,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "El paso del Bruinen",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1018,
+    "diaDeViaje": 42,
+    "capitulo": "Libro II · Hito 050",
+    "textoCorto": "El paso del Bruinen ",
+    "textoLargo": "El refugio tiene música y memoria, pero la urgencia no desaparece. En El paso del Bruinen, se escucha agua a lo lejos, aunque no se ve. Hay dudas, pero también una terquedad noble que empuja. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una puerta que se cierra sin hacer ruido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 51,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Tierras de Eregion",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1037,
+    "diaDeViaje": 45,
+    "capitulo": "Libro II · Hito 051",
+    "textoCorto": "Tierras de Eregion ",
+    "textoLargo": "En Tierras de Eregion, el mundo cambia de escala. Entre pasos de roca y nieve, la compañía aprende a depender de los demás. Se escucha agua a lo lejos, aunque no se ve. Sam se aferra a lo simple: comida, fuego, una promesa. Desde aquí, la marcha se vuelve más seria, más interior. Es un lugar que no perdona distracciones.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 52,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Hollin y la nieve",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1057,
+    "diaDeViaje": 48,
+    "capitulo": "Libro II · Hito 052",
+    "textoCorto": "Hollin y la nieve ",
+    "textoLargo": "En Hollin y la nieve se nota por primera vez que la historia ya está en marcha. Sam se aferra a lo simple: comida, fuego, una promesa. Las decisiones aquí son de las que cambian a una persona. Las sombras son más largas de lo normal. Desde aquí, la marcha se vuelve más seria, más interior. Es una piedra de toque para la esperanza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/52.png"
+  },
+  {
+    "id": 53,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Acecho del Caradhras",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1076,
+    "diaDeViaje": 51,
+    "capitulo": "Libro II · Hito 053",
+    "textoCorto": "Acecho del Caradhras ",
+    "textoLargo": "En Acecho del Caradhras se nota por primera vez que la historia ya está en marcha. Entre pasos de roca y nieve, la compañía aprende a depender de los demás. Se escucha agua a lo lejos, aunque no se ve. Sam se aferra a lo simple: comida, fuego, una promesa. Este hito no promete seguridad: promete sentido. Es una ventana breve a la belleza del mundo.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/53.jpeg"
+  },
+  {
+    "id": 54,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Huida al paso inferior",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1096,
+    "diaDeViaje": 55,
+    "capitulo": "Libro II · Hito 054",
+    "textoCorto": "Huida al paso inferior ",
+    "textoLargo": "El refugio tiene música y memoria, pero la urgencia no desaparece. En Huida al paso inferior, se escucha agua a lo lejos, aunque no se ve. Hay dudas, pero también una terquedad noble que empuja. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una pausa para apretar los dientes.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 55,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Las Puertas de Moria",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1115,
+    "diaDeViaje": 58,
+    "capitulo": "Libro II · Hito 055",
+    "textoCorto": "Las Puertas de Moria ",
+    "textoLargo": "En Las Puertas de Moria se nota por primera vez que la historia ya está en marcha. Entre pasos de roca y nieve, la compañía aprende a depender de los demás. El suelo cruje bajo los pies como si protestara. La piedra oscura guarda ecos; cada pasillo parece recordar antiguas caídas. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Desde aquí, la marcha se vuelve más seria, más interior. Es un trozo de verdad entre rumores.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/55.png"
+  },
+  {
+    "id": 56,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Oscuridad en Khazad-dûm",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1135,
+    "diaDeViaje": 61,
+    "capitulo": "Libro II · Hito 056",
+    "textoCorto": "Oscuridad en Khazad-dûm ",
+    "textoLargo": "En torno a Oscuridad en Khazad-dûm se condensa una idea simple: seguir. El refugio tiene música y memoria, pero la urgencia no desaparece. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El suelo cruje bajo los pies como si protestara. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una despedida camuflada de avance.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 57,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "La Cámara de Mazarbul",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1154,
+    "diaDeViaje": 64,
+    "capitulo": "Libro II · Hito 057",
+    "textoCorto": "La Cámara de Mazarbul ",
+    "textoLargo": "Las montañas enseñan que la altura no perdona la duda. En La Cámara de Mazarbul, hay humo en el horizonte. Hay dudas, pero también una terquedad noble que empuja. Y así, el paso siguiente ya no será igual. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es una despedida camuflada de avance.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 58,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "La Tumba de Balin",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1174,
+    "diaDeViaje": 68,
+    "capitulo": "Libro II · Hito 058",
+    "textoCorto": "La Tumba de Balin ",
+    "textoLargo": "La Tumba de Balin no es solo un punto en el mapa: es un cambio de ritmo. Entre pasos de roca y nieve, la compañía aprende a depender de los demás. El aire sabe a tierra mojada. Sam se aferra a lo simple: comida, fuego, una promesa. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una fogata breve en mitad de una noche larga.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/58.jpeg"
+  },
+  {
+    "id": 59,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "El puente de Khazad-dûm",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1193,
+    "diaDeViaje": 71,
+    "capitulo": "Libro II · Hito 059",
+    "textoCorto": "El puente de Khazad-dûm ",
+    "textoLargo": "Las montañas enseñan que la altura no perdona la duda. En El puente de Khazad-dûm, un olor metálico, casi imperceptible, se cuela en la escena. Hay dudas, pero también una terquedad noble que empuja. Este hito no promete seguridad: promete sentido. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es una esquina desde la que se ve la guerra venir.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Gandalf",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 60,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "¡No puedes pasar!",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1213,
+    "diaDeViaje": 74,
+    "capitulo": "Libro II · Hito 060",
+    "textoCorto": "¡No puedes pasar! ",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; ¡No puedes pasar! es uno de ellos. El refugio tiene música y memoria, pero la urgencia no desaparece. El aire sabe a tierra mojada. Sam se aferra a lo simple: comida, fuego, una promesa. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un paso medido sobre hielo fino.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/60.jpeg"
+  },
+  {
+    "id": 61,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "El Valle de Dimrill",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1232,
+    "diaDeViaje": 77,
+    "capitulo": "Libro II · Hito 061",
+    "textoCorto": "El Valle de Dimrill ",
+    "textoLargo": "En El Valle de Dimrill, lo cotidiano y lo legendario se rozan sin pedir permiso. Las montañas enseñan que la altura no perdona la duda. Un olor metálico, casi imperceptible, se cuela en la escena. Sam se aferra a lo simple: comida, fuego, una promesa. Desde aquí, la marcha se vuelve más seria, más interior. Es la clase de lugar que obliga a bajar la voz.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/61.jpeg"
+  },
+  {
+    "id": 62,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "El lago Kheled-zâram",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1252,
+    "diaDeViaje": 80,
+    "capitulo": "Libro II · Hito 062",
+    "textoCorto": "El lago Kheled-zâram ",
+    "textoLargo": "En torno a El lago Kheled-zâram se condensa una idea simple: seguir. Las decisiones aquí son de las que cambian a una persona. El miedo no grita; se instala. Todo parece demasiado quieto. Este hito no promete seguridad: promete sentido. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es un juramento que se renueva sin palabras.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 63,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Naith de Lórien (vigilantes)",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1271,
+    "diaDeViaje": 84,
+    "capitulo": "Libro II · Hito 063",
+    "textoCorto": "Naith de Lórien (vigilantes) ",
+    "textoLargo": "Naith de Lórien (vigilantes) llega con el tipo de silencio que anuncia problemas. Las montañas enseñan que la altura no perdona la duda. El suelo cruje bajo los pies como si protestara. La esperanza aquí no es optimismo, es obstinación. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un respiro que no llega a ser descanso.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 64,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Cerin Amroth",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1291,
+    "diaDeViaje": 87,
+    "capitulo": "Libro II · Hito 064",
+    "textoCorto": "Cerin Amroth ",
+    "textoLargo": "Si el viaje tuviera una respiración, Cerin Amroth sería una inhalación profunda. Las montañas enseñan que la altura no perdona la duda. Un olor metálico, casi imperceptible, se cuela en la escena. Hay dudas, pero también una terquedad noble que empuja. Este hito no promete seguridad: promete sentido. Es una brújula que apunta al deber.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 65,
+    "acto": "Rivendel y Montañas Nubladas",
+    "titulo": "Caras Galadhon",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1310,
+    "diaDeViaje": 90,
+    "capitulo": "Libro II · Hito 065",
+    "textoCorto": "Caras Galadhon ",
+    "textoLargo": "Caras Galadhon no es solo un punto en el mapa: es un cambio de ritmo. Entre pasos de roca y nieve, la compañía aprende a depender de los demás. Todo parece demasiado quieto. La belleza aquí es un filo: consuela y, a la vez, te recuerda lo que no podrás conservar. El miedo no grita; se instala. Este hito no promete seguridad: promete sentido. Es un susurro antiguo entre piedras viejas.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli",
+      "Boromir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/65.jpeg"
+  },
+  {
+    "id": 66,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Galadriel y Celeborn",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1310,
+    "diaDeViaje": 91,
+    "capitulo": "Libro II · Hito 066",
+    "textoCorto": "Galadriel y Celeborn ",
+    "textoLargo": "Galadriel y Celeborn no es solo un punto en el mapa: es un cambio de ritmo. Hay dudas, pero también una terquedad noble que empuja. Cada remo y cada orilla traen presagios. Todo parece demasiado quieto. Y así, el paso siguiente ya no será igual. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es un giro del camino que también gira por dentro.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/66.jpeg"
+  },
+  {
+    "id": 67,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "El Espejo de Galadriel",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1338,
+    "diaDeViaje": 93,
+    "capitulo": "Libro II · Hito 067",
+    "textoCorto": "El Espejo de Galadriel ",
+    "textoLargo": "El río es una flecha: te empuja hacia adelante aunque quieras pensar. En El Espejo de Galadriel, el aire sabe a tierra mojada. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Desde aquí, la marcha se vuelve más seria, más interior. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un latido lento de la Tierra Media.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 68,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "La prueba del corazón",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1366,
+    "diaDeViaje": 94,
+    "capitulo": "Libro II · Hito 068",
+    "textoCorto": "La prueba del corazón ",
+    "textoLargo": "Cada remo y cada orilla traen presagios. En La prueba del corazón, un olor metálico, casi imperceptible, se cuela en la escena. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Este hito no promete seguridad: promete sentido. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es un lugar donde el pan sabe distinto.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 69,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Regalos de Lórien",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1393,
+    "diaDeViaje": 96,
+    "capitulo": "Libro II · Hito 069",
+    "textoCorto": "Regalos de Lórien ",
+    "textoLargo": "En Regalos de Lórien, el mundo cambia de escala. La belleza aquí no es suave; es antigua y exigente. Un olor metálico, casi imperceptible, se cuela en la escena. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Este hito no promete seguridad: promete sentido. Es una calma que no se fía.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/69.jpeg"
+  },
+  {
+    "id": 70,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Cloaks y lembas",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1421,
+    "diaDeViaje": 97,
+    "capitulo": "Libro II · Hito 070",
+    "textoCorto": "Cloaks y lembas ",
+    "textoLargo": "Cloaks y lembas llega con el tipo de silencio que anuncia problemas. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El tiempo se vuelve raro: como si el día durara más dentro del bosque. El aire sabe a tierra mojada. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una victoria que no hace ruido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 71,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Barcas élficas",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1449,
+    "diaDeViaje": 99,
+    "capitulo": "Libro II · Hito 071",
+    "textoCorto": "Barcas élficas ",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; Barcas élficas es uno de ellos. Cada remo y cada orilla traen presagios. Las sombras son más largas de lo normal. Hay dudas, pero también una terquedad noble que empuja. Y así, el paso siguiente ya no será igual. Es un recordatorio de que el peligro aprende rápido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 72,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "El gran Anduin",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1477,
+    "diaDeViaje": 100,
+    "capitulo": "Libro II · Hito 072",
+    "textoCorto": "El gran Anduin ",
+    "textoLargo": "El gran Anduin llega con el tipo de silencio que anuncia problemas. Cada remo y cada orilla traen presagios. El suelo cruje bajo los pies como si protestara. El agua arrastra dudas. El río no pregunta; solo lleva. Hay dudas, pero también una terquedad noble que empuja. Desde aquí, la marcha se vuelve más seria, más interior. Es una pausa para apretar los dientes.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/72.jpeg"
+  },
+  {
+    "id": 73,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Los rápidos y la niebla",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1504,
+    "diaDeViaje": 102,
+    "capitulo": "Libro II · Hito 073",
+    "textoCorto": "Los rápidos y la niebla ",
+    "textoLargo": "Los rápidos y la niebla suena a pausa, pero trae consecuencias. Sam se aferra a lo simple: comida, fuego, una promesa. Cada remo y cada orilla traen presagios. El silencio se rompe con un pájaro que sale disparado. Este hito no promete seguridad: promete sentido. Es una piedra de toque para la esperanza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 74,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Argonath: las Estatuas",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1532,
+    "diaDeViaje": 103,
+    "capitulo": "Libro II · Hito 074",
+    "textoCorto": "Argonath: las Estatuas ",
+    "textoLargo": "La belleza aquí no es suave; es antigua y exigente. En Argonath: las Estatuas, el suelo cruje bajo los pies como si protestara. La esperanza aquí no es optimismo, es obstinación. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un canto lejano que no se olvida.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin",
+      "Aragorn",
+      "Legolas",
+      "Gimli"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/74.jpeg"
+  },
+  {
+    "id": 75,
+    "acto": "Lothlórien y el Anduin",
+    "titulo": "Amon Hen y la ruptura",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 1560,
+    "diaDeViaje": 105,
+    "capitulo": "Libro II · Hito 075",
+    "textoCorto": "Amon Hen y la ruptura ",
+    "textoLargo": "En torno a Amon Hen y la ruptura se condensa una idea simple: seguir. La belleza aquí no es suave; es antigua y exigente. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Las sombras son más largas de lo normal. Desde aquí, la marcha se vuelve más seria, más interior. Es una herida que enseña.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/75.jpeg"
+  },
+  {
+    "id": 76,
+    "acto": "Hacia Mordor",
+    "titulo": "Rauros: el eco de Boromir",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1560,
+    "diaDeViaje": 106,
+    "capitulo": "Libro IV · Hito 076",
+    "textoCorto": "Rauros: el eco de Boromir ",
+    "textoLargo": "En torno a Rauros: el eco de Boromir se condensa una idea simple: seguir. Avanzar cuesta, pero detenerse cuesta más. Hay dudas, pero también una terquedad noble que empuja. El aire sabe a tierra mojada. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una luz pequeña contra mucha noche.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 77,
+    "acto": "Hacia Mordor",
+    "titulo": "Huida hacia Emyn Muil",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1578,
+    "diaDeViaje": 108,
+    "capitulo": "Libro IV · Hito 077",
+    "textoCorto": "Huida hacia Emyn Muil ",
+    "textoLargo": "Huida hacia Emyn Muil llega con el tipo de silencio que anuncia problemas. Avanzar cuesta, pero detenerse cuesta más. Las sombras son más largas de lo normal. El miedo no grita; se instala. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una puntada en la tela del destino.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 78,
+    "acto": "Hacia Mordor",
+    "titulo": "Peñascos y laberintos",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1597,
+    "diaDeViaje": 110,
+    "capitulo": "Libro IV · Hito 078",
+    "textoCorto": "Peñascos y laberintos ",
+    "textoLargo": "En torno a Peñascos y laberintos se condensa una idea simple: seguir. El paisaje se endurece y hasta el aire parece pesar más. El miedo no grita; se instala. El aire sabe a tierra mojada. Desde aquí, la marcha se vuelve más seria, más interior. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es una pausa para apretar los dientes.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/78.jpeg"
+  },
+  {
+    "id": 79,
+    "acto": "Hacia Mordor",
+    "titulo": "Gollum acecha",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1615,
+    "diaDeViaje": 111,
+    "capitulo": "Libro IV · Hito 079",
+    "textoCorto": "Gollum acecha ",
+    "textoLargo": "En torno a Gollum acecha se condensa una idea simple: seguir. La guerra se siente cerca aunque no se vea: una vibración en el suelo. El miedo no grita; se instala. El suelo cruje bajo los pies como si protestara. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un faro cuando todo parece igual.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 80,
+    "acto": "Hacia Mordor",
+    "titulo": "Captura de Gollum",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 1634,
+    "diaDeViaje": 113,
+    "capitulo": "Libro IV · Hito 080",
+    "textoCorto": "Captura de Gollum ",
+    "textoLargo": "En torno a Captura de Gollum se condensa una idea simple: seguir. Las rutas se estrechan, y con ellas la paciencia. La esperanza aquí no es optimismo, es obstinación. El aire sabe a tierra mojada. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un respiro que no llega a ser descanso.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 81,
+    "acto": "Hacia Mordor",
+    "titulo": "Juramento por el Tesoro",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 1652,
+    "diaDeViaje": 115,
+    "capitulo": "Libro IV · Hito 081",
+    "textoCorto": "Juramento por el Tesoro ",
+    "textoLargo": "Juramento por el Tesoro no es solo un punto en el mapa: es un cambio de ritmo. La guerra se siente cerca aunque no se vea: una vibración en el suelo. Las sombras son más largas de lo normal. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Este hito no promete seguridad: promete sentido. Es un plato vacío y una decisión llena.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 82,
+    "acto": "Hacia Mordor",
+    "titulo": "Los Pantanos de la Muerte",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1671,
+    "diaDeViaje": 117,
+    "capitulo": "Libro IV · Hito 082",
+    "textoCorto": "Los Pantanos de la Muerte ",
+    "textoLargo": "En torno a Los Pantanos de la Muerte se condensa una idea simple: seguir. Las rutas se estrechan, y con ellas la paciencia. Bajo el agua quieta, las caras del pasado parecen mirarte y pedirte que no repitas sus errores. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Todo parece demasiado quieto. Desde aquí, la marcha se vuelve más seria, más interior. Es una lección sin maestro.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/82.jpeg"
+  },
+  {
+    "id": 83,
+    "acto": "Hacia Mordor",
+    "titulo": "Luces de los muertos",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1689,
+    "diaDeViaje": 119,
+    "capitulo": "Libro IV · Hito 083",
+    "textoCorto": "Luces de los muertos ",
+    "textoLargo": "Luces de los muertos suena a pausa, pero trae consecuencias. El paisaje se endurece y hasta el aire parece pesar más. El silencio se rompe con un pájaro que sale disparado. Sam se aferra a lo simple: comida, fuego, una promesa. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una página doblada en el libro del viaje.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 84,
+    "acto": "Hacia Mordor",
+    "titulo": "El camino de la serpiente",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1707,
+    "diaDeViaje": 120,
+    "capitulo": "Libro IV · Hito 084",
+    "textoCorto": "El camino de la serpiente ",
+    "textoLargo": "El paisaje se endurece y hasta el aire parece pesar más. En El camino de la serpiente, hay humo en el horizonte. El miedo no grita; se instala. Desde aquí, la marcha se vuelve más seria, más interior. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una esquina desde la que se ve la guerra venir.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 85,
+    "acto": "Hacia Mordor",
+    "titulo": "Vista de las Montañas de Ceniza",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1726,
+    "diaDeViaje": 122,
+    "capitulo": "Libro IV · Hito 085",
+    "textoCorto": "Vista de las Montañas de Ceniza ",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; Vista de las Montañas de Ceniza es uno de ellos. Sam se aferra a lo simple: comida, fuego, una promesa. El paisaje se endurece y hasta el aire parece pesar más. Todo parece demasiado quieto. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es una pausa para apretar los dientes.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 86,
+    "acto": "Hacia Mordor",
+    "titulo": "El Morannon (Puerta Negra)",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1744,
+    "diaDeViaje": 124,
+    "capitulo": "Libro IV · Hito 086",
+    "textoCorto": "El Morannon (Puerta Negra) ",
+    "textoLargo": "En torno a El Morannon (Puerta Negra) se condensa una idea simple: seguir. Avanzar cuesta, pero detenerse cuesta más. La esperanza aquí no es optimismo, es obstinación. Se escucha agua a lo lejos, aunque no se ve. Y así, el paso siguiente ya no será igual. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un borde donde asoma el abismo.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/86.jpeg"
+  },
+  {
+    "id": 87,
+    "acto": "Hacia Mordor",
+    "titulo": "Torres de los Dientes",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1763,
+    "diaDeViaje": 126,
+    "capitulo": "Libro IV · Hito 087",
+    "textoCorto": "Torres de los Dientes ",
+    "textoLargo": "Las rutas se estrechan, y con ellas la paciencia. En Torres de los Dientes, hay humo en el horizonte. Hay dudas, pero también una terquedad noble que empuja. Y así, el paso siguiente ya no será igual. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un silencio con nombre propio.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 88,
+    "acto": "Hacia Mordor",
+    "titulo": "Decisión: no entrar",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 1781,
+    "diaDeViaje": 127,
+    "capitulo": "Libro IV · Hito 088",
+    "textoCorto": "Decisión: no entrar ",
+    "textoLargo": "En torno a Decisión: no entrar se condensa una idea simple: seguir. Avanzar cuesta, pero detenerse cuesta más. El miedo no grita; se instala. Hay humo en el horizonte. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un giro del camino que también gira por dentro.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 89,
+    "acto": "Hacia Mordor",
+    "titulo": "Rumbo al Sur (Ithilien)",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1799,
+    "diaDeViaje": 129,
+    "capitulo": "Libro IV · Hito 089",
+    "textoCorto": "Rumbo al Sur (Ithilien) ",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; Rumbo al Sur (Ithilien) es uno de ellos. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. La guerra se siente cerca aunque no se vea: una vibración en el suelo. Se escucha agua a lo lejos, aunque no se ve. Y así, el paso siguiente ya no será igual. Es una luz pequeña contra mucha noche.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/89.jpeg"
+  },
+  {
+    "id": 90,
+    "acto": "Hacia Mordor",
+    "titulo": "Hierba fresca y sol",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1818,
+    "diaDeViaje": 131,
+    "capitulo": "Libro IV · Hito 090",
+    "textoCorto": "Hierba fresca y sol ",
+    "textoLargo": "El paisaje se endurece y hasta el aire parece pesar más. En Hierba fresca y sol, un olor metálico, casi imperceptible, se cuela en la escena. La esperanza aquí no es optimismo, es obstinación. Este hito no promete seguridad: promete sentido. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es una lección sin maestro.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 91,
+    "acto": "Hacia Mordor",
+    "titulo": "Emboscada de los Hombres del Sur",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 1836,
+    "diaDeViaje": 133,
+    "capitulo": "Libro IV · Hito 091",
+    "textoCorto": "Emboscada de los Hombres del Sur ",
+    "textoLargo": "La guerra se siente cerca aunque no se vea: una vibración en el suelo. En Emboscada de los Hombres del Sur, el suelo cruje bajo los pies como si protestara. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Este hito no promete seguridad: promete sentido. Es un susurro antiguo entre piedras viejas.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 92,
+    "acto": "Hacia Mordor",
+    "titulo": "Encuentro con Faramir",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 1855,
+    "diaDeViaje": 135,
+    "capitulo": "Libro IV · Hito 092",
+    "textoCorto": "Encuentro con Faramir ",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; Encuentro con Faramir es uno de ellos. El miedo no grita; se instala. Las rutas se estrechan, y con ellas la paciencia. Todo parece demasiado quieto. Este hito no promete seguridad: promete sentido. Es una luz pequeña contra mucha noche.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum",
+      "Faramir"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/92.jpeg"
+  },
+  {
+    "id": 93,
+    "acto": "Hacia Mordor",
+    "titulo": "Henneth Annûn",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1873,
+    "diaDeViaje": 136,
+    "capitulo": "Libro IV · Hito 093",
+    "textoCorto": "Henneth Annûn ",
+    "textoLargo": "Henneth Annûn suena a pausa, pero trae consecuencias. El paisaje se endurece y hasta el aire parece pesar más. Un olor metálico, casi imperceptible, se cuela en la escena. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un borde donde asoma el abismo.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum",
+      "Faramir"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 94,
+    "acto": "Hacia Mordor",
+    "titulo": "El estanque prohibido",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1892,
+    "diaDeViaje": 138,
+    "capitulo": "Libro IV · Hito 094",
+    "textoCorto": "El estanque prohibido ",
+    "textoLargo": "Hay lugares que parecen pequeños hasta que te obligan a decidir; El estanque prohibido es uno de ellos. Hay dudas, pero también una terquedad noble que empuja. La guerra se siente cerca aunque no se vea: una vibración en el suelo. El aire sabe a tierra mojada. Este hito no promete seguridad: promete sentido. Es una puerta que se cierra sin hacer ruido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 95,
+    "acto": "Hacia Mordor",
+    "titulo": "El cruce hacia el Valle del Morgul",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1910,
+    "diaDeViaje": 140,
+    "capitulo": "Libro IV · Hito 095",
+    "textoCorto": "El cruce hacia el Valle del Morgul ",
+    "textoLargo": "El cruce hacia el Valle del Morgul suena a pausa, pero trae consecuencias. El paisaje se endurece y hasta el aire parece pesar más. El silencio se rompe con un pájaro que sale disparado. El miedo no grita; se instala. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un mapa que se vuelve real.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 96,
+    "acto": "Mordor",
+    "titulo": "Ithilien profundo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1910,
+    "diaDeViaje": 141,
+    "capitulo": "Libro VI · Hito 096",
+    "textoCorto": "Ithilien profundo ",
+    "textoLargo": "En Ithilien profundo, el mundo cambia de escala. Hay dudas, pero también una terquedad noble que empuja. El cielo parece vigilante; incluso las piedras parecen delatarte. Un olor metálico, casi imperceptible, se cuela en la escena. Este hito no promete seguridad: promete sentido. Es una piedra caliente en un bolsillo frío.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 97,
+    "acto": "Mordor",
+    "titulo": "Las Cruces del camino",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 1950,
+    "diaDeViaje": 143,
+    "capitulo": "Libro VI · Hito 097",
+    "textoCorto": "Las Cruces del camino ",
+    "textoLargo": "Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. En Las Cruces del camino, el suelo cruje bajo los pies como si protestara. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Este hito no promete seguridad: promete sentido. Es una herida que enseña.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 98,
+    "acto": "Mordor",
+    "titulo": "Minas Morgul",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 1989,
+    "diaDeViaje": 145,
+    "capitulo": "Libro VI · Hito 098",
+    "textoCorto": "Minas Morgul ",
+    "textoLargo": "En torno a Minas Morgul se condensa una idea simple: seguir. El cielo parece vigilante; incluso las piedras parecen delatarte. La esperanza aquí no es optimismo, es obstinación. Todo parece demasiado quieto. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un umbral que nadie cruza igual.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/98.jpeg"
+  },
+  {
+    "id": 99,
+    "acto": "Mordor",
+    "titulo": "La escalera interminable",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2029,
+    "diaDeViaje": 146,
+    "capitulo": "Libro VI · Hito 099",
+    "textoCorto": "La escalera interminable ",
+    "textoLargo": "La escalera interminable llega con el tipo de silencio que anuncia problemas. El cielo parece vigilante; incluso las piedras parecen delatarte. Todo parece demasiado quieto. La subida no es solo física; es una prueba de nervio, silencio y fe en el compañero. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Desde aquí, la marcha se vuelve más seria, más interior. Es una línea recta que el mundo intenta torcer.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 100,
+    "acto": "Mordor",
+    "titulo": "Túneles de Cirith Ungol",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2069,
+    "diaDeViaje": 148,
+    "capitulo": "Libro VI · Hito 100",
+    "textoCorto": "Túneles de Cirith Ungol ",
+    "textoLargo": "Túneles de Cirith Ungol suena a pausa, pero trae consecuencias. Sam se aferra a lo simple: comida, fuego, una promesa. La tierra es ceniza y la luz, una promesa rota. La subida no es solo física; es una prueba de nervio, silencio y fe en el compañero. El aire sabe a tierra mojada. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una piedra blanca entre tanta ceniza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/100.jpeg"
+  },
+  {
+    "id": 101,
+    "acto": "Mordor",
+    "titulo": "La guarida de Ella-Laraña",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2109,
+    "diaDeViaje": 150,
+    "capitulo": "Libro VI · Hito 101",
+    "textoCorto": "La guarida de Ella-Laraña ",
+    "textoLargo": "En torno a La guarida de Ella-Laraña se condensa una idea simple: seguir. La tierra es ceniza y la luz, una promesa rota. La esperanza aquí no es optimismo, es obstinación. Las sombras son más largas de lo normal. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una muesca más en la paciencia.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/101.jpeg"
+  },
+  {
+    "id": 102,
+    "acto": "Mordor",
+    "titulo": "El frasco de Galadriel",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2148,
+    "diaDeViaje": 152,
+    "capitulo": "Libro VI · Hito 102",
+    "textoCorto": "El frasco de Galadriel ",
+    "textoLargo": "Cada paso es una negociación con el hambre, la sed y el miedo. En El frasco de Galadriel, un olor metálico, casi imperceptible, se cuela en la escena. Sam se aferra a lo simple: comida, fuego, una promesa. Este hito no promete seguridad: promete sentido. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es una esquina desde la que se ve la guerra venir.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 103,
+    "acto": "Mordor",
+    "titulo": "Frodo cae",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 2188,
+    "diaDeViaje": 154,
+    "capitulo": "Libro VI · Hito 103",
+    "textoCorto": "Frodo cae ",
+    "textoLargo": "Si el viaje tuviera una respiración, Frodo cae sería una inhalación profunda. Cada paso es una negociación con el hambre, la sed y el miedo. Se escucha agua a lo lejos, aunque no se ve. La esperanza aquí no es optimismo, es obstinación. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un rumor que se vuelve certeza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 104,
+    "acto": "Mordor",
+    "titulo": "Sam toma el Anillo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2228,
+    "diaDeViaje": 155,
+    "capitulo": "Libro VI · Hito 104",
+    "textoCorto": "Sam toma el Anillo ",
+    "textoLargo": "En Sam toma el Anillo, el mundo cambia de escala. El miedo no grita; se instala. La tierra es ceniza y la luz, una promesa rota. Un canto extraño rompe la lógica del miedo: hay fuerzas que no obedecen al Anillo ni a la Sombra. El aire sabe a tierra mojada. Desde aquí, la marcha se vuelve más seria, más interior. Es una derrota que no te derrota.",
+    "acompañantes": [
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 105,
+    "acto": "Mordor",
+    "titulo": "La Torre de Cirith Ungol",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2267,
+    "diaDeViaje": 157,
+    "capitulo": "Libro VI · Hito 105",
+    "textoCorto": "La Torre de Cirith Ungol ",
+    "textoLargo": "La Torre de Cirith Ungol llega con el tipo de silencio que anuncia problemas. Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. Todo parece demasiado quieto. La subida no es solo física; es una prueba de nervio, silencio y fe en el compañero. Sam se aferra a lo simple: comida, fuego, una promesa. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una senda que pide humildad.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gollum"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 106,
+    "acto": "Mordor",
+    "titulo": "Orcos en guerra",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2307,
+    "diaDeViaje": 159,
+    "capitulo": "Libro VI · Hito 106",
+    "textoCorto": "Orcos en guerra ",
+    "textoLargo": "Cada paso es una negociación con el hambre, la sed y el miedo. En Orcos en guerra, hay humo en el horizonte. El miedo no grita; se instala. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Aquí se entiende que la valentía rara vez se siente como valentía; más bien se siente como cansancio y aun así seguir. Es un lugar donde las mentiras duran poco.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 107,
+    "acto": "Mordor",
+    "titulo": "Sam encuentra a Frodo",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2347,
+    "diaDeViaje": 161,
+    "capitulo": "Libro VI · Hito 107",
+    "textoCorto": "Sam encuentra a Frodo ",
+    "textoLargo": "El cielo parece vigilante; incluso las piedras parecen delatarte. En Sam encuentra a Frodo, se escucha agua a lo lejos, aunque no se ve. El miedo no grita; se instala. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es un límite que se cruza por amor.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/107.jpeg"
+  },
+  {
+    "id": 108,
+    "acto": "Mordor",
+    "titulo": "Disfraz de orco",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2386,
+    "diaDeViaje": 162,
+    "capitulo": "Libro VI · Hito 108",
+    "textoCorto": "Disfraz de orco ",
+    "textoLargo": "Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. En Disfraz de orco, todo parece demasiado quieto. Hay dudas, pero también una terquedad noble que empuja. Este hito no promete seguridad: promete sentido. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un canto lejano que no se olvida.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 109,
+    "acto": "Mordor",
+    "titulo": "Entrada a Mordor",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 2426,
+    "diaDeViaje": 164,
+    "capitulo": "Libro VI · Hito 109",
+    "textoCorto": "Entrada a Mordor ",
+    "textoLargo": "En Entrada a Mordor, el mundo cambia de escala. Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. Se escucha agua a lo lejos, aunque no se ve. El miedo no grita; se instala. Desde aquí, la marcha se vuelve más seria, más interior. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es un latido lento de la Tierra Media.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/109.jpeg"
+  },
+  {
+    "id": 110,
+    "acto": "Mordor",
+    "titulo": "El Mar de Ceniza",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2466,
+    "diaDeViaje": 166,
+    "capitulo": "Libro VI · Hito 110",
+    "textoCorto": "El Mar de Ceniza ",
+    "textoLargo": "En torno a El Mar de Ceniza se condensa una idea simple: seguir. Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. Hay dudas, pero también una terquedad noble que empuja. El suelo cruje bajo los pies como si protestara. Y así, el paso siguiente ya no será igual. Es la clase de lugar que obliga a bajar la voz.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 111,
+    "acto": "Mordor",
+    "titulo": "Gorgoroth: polvo y viento",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2506,
+    "diaDeViaje": 168,
+    "capitulo": "Libro VI · Hito 111",
+    "textoCorto": "Gorgoroth: polvo y viento ",
+    "textoLargo": "Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. En Gorgoroth: polvo y viento, un olor metálico, casi imperceptible, se cuela en la escena. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Desde aquí, la marcha se vuelve más seria, más interior. Es una piedra caliente en un bolsillo frío.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 112,
+    "acto": "Mordor",
+    "titulo": "La montaña al frente",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2545,
+    "diaDeViaje": 170,
+    "capitulo": "Libro VI · Hito 112",
+    "textoCorto": "La montaña al frente ",
+    "textoLargo": "Si el viaje tuviera una respiración, La montaña al frente sería una inhalación profunda. Hay dudas, pero también una terquedad noble que empuja. Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. Se escucha agua a lo lejos, aunque no se ve. Desde aquí, la marcha se vuelve más seria, más interior. Es una piedra de toque para la esperanza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/112.jpeg"
+  },
+  {
+    "id": 113,
+    "acto": "Mordor",
+    "titulo": "Sed y desesperación",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2585,
+    "diaDeViaje": 171,
+    "capitulo": "Libro VI · Hito 113",
+    "textoCorto": "Sed y desesperación ",
+    "textoLargo": "Sed y desesperación no es solo un punto en el mapa: es un cambio de ritmo. La esperanza aquí no es optimismo, es obstinación. El cielo parece vigilante; incluso las piedras parecen delatarte. El aire sabe a tierra mojada. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un borde donde asoma el abismo.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 114,
+    "acto": "Mordor",
+    "titulo": "El camino al Monte del Destino",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 2625,
+    "diaDeViaje": 173,
+    "capitulo": "Libro VI · Hito 114",
+    "textoCorto": "El camino al Monte del Destino ",
+    "textoLargo": "En torno a El camino al Monte del Destino se condensa una idea simple: seguir. El cielo parece vigilante; incluso las piedras parecen delatarte. No hay música para este momento: solo fuego, decisión y un borde demasiado estrecho. Hay dudas, pero también una terquedad noble que empuja. Se escucha agua a lo lejos, aunque no se ve. Desde aquí, la marcha se vuelve más seria, más interior. Es una pausa para apretar los dientes.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 115,
+    "acto": "Mordor",
+    "titulo": "La rampa final",
+    "tipo": "camino",
+    "distanciaDesdeInicioKm": 2664,
+    "diaDeViaje": 175,
+    "capitulo": "Libro VI · Hito 115",
+    "textoCorto": "La rampa final ",
+    "textoLargo": "Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. En La rampa final, las sombras son más largas de lo normal. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un punto donde la prudencia salva más que la fuerza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/115.jpeg"
+  },
+  {
+    "id": 116,
+    "acto": "Mordor",
+    "titulo": "La Grieta del Destino",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2704,
+    "diaDeViaje": 177,
+    "capitulo": "Libro VI · Hito 116",
+    "textoCorto": "La Grieta del Destino ",
+    "textoLargo": "En torno a La Grieta del Destino se condensa una idea simple: seguir. El cielo parece vigilante; incluso las piedras parecen delatarte. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El suelo cruje bajo los pies como si protestara. Desde aquí, la marcha se vuelve más seria, más interior. Es un límite que se cruza por amor.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/116.png"
+  },
+  {
+    "id": 117,
+    "acto": "Mordor",
+    "titulo": "El Anillo reclama",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 2744,
+    "diaDeViaje": 179,
+    "capitulo": "Libro VI · Hito 117",
+    "textoCorto": "El Anillo reclama ",
+    "textoLargo": "El Anillo reclama no es solo un punto en el mapa: es un cambio de ritmo. El cielo parece vigilante; incluso las piedras parecen delatarte. El aire sabe a tierra mojada. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Y así, el paso siguiente ya no será igual. Es una senda que pide humildad.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 118,
+    "acto": "Mordor",
+    "titulo": "Gollum y la caída",
+    "tipo": "evento",
+    "distanciaDesdeInicioKm": 2784,
+    "diaDeViaje": 180,
+    "capitulo": "Libro VI · Hito 118",
+    "textoCorto": "Gollum y la caída ",
+    "textoLargo": "Gollum y la caída suena a pausa, pero trae consecuencias. Cada paso es una negociación con el hambre, la sed y el miedo. Hay humo en el horizonte. La esperanza aquí no es optimismo, es obstinación. Lo que queda atrás empieza a doler; lo que viene, a imponer respeto. Es un punto donde la prudencia salva más que la fuerza.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 119,
+    "acto": "Mordor",
+    "titulo": "Fuego y ruina",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2823,
+    "diaDeViaje": 182,
+    "capitulo": "Libro VI · Hito 119",
+    "textoCorto": "Fuego y ruina ",
+    "textoLargo": "Fuego y ruina suena a pausa, pero trae consecuencias. Aquí la voluntad se mide en cosas mínimas: seguir, respirar, no rendirse. El aire sabe a tierra mojada. La esperanza aquí no es optimismo, es obstinación. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una piedra caliente en un bolsillo frío.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 120,
+    "acto": "Mordor",
+    "titulo": "El peso que permanece",
+    "tipo": "lugar",
+    "distanciaDesdeInicioKm": 2863,
+    "diaDeViaje": 184,
+    "capitulo": "Libro VI · Hito 120",
+    "textoCorto": "La misión ha terminado, pero las heridas no.",
+    "textoLargo": "En El peso que permanece se nota por primera vez que la historia ya está en marcha. El cielo parece vigilante; incluso las piedras parecen delatarte. El aire sabe a tierra mojada. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Y así, el paso siguiente ya no será igual. Es una puerta que se cierra sin hacer ruido.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Gandalf"
+    ],
+    "imagen": " "
+  },
+  {
+    "id": 121,
+    "acto": "Epílogo",
+    "titulo": "La Grieta del Destino",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2875,
+    "diaDeViaje": "Día 220",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "El corazón del fuego.",
+    "textoLargo": "Lo perdido no vuelve, pero lo vivido se queda. En La Grieta del Destino, el suelo cruje bajo los pies como si protestara. El miedo no grita; se instala. Y así, el paso siguiente ya no será igual. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es un trozo de verdad entre rumores.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 122,
+    "acto": "Epílogo",
+    "titulo": "El Anillo es destruido",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2887,
+    "diaDeViaje": "Día 221",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "El mal cae por su propio peso.",
+    "textoLargo": "Las victorias reales suelen llegar mezcladas con melancolía. En El Anillo es destruido, las sombras son más largas de lo normal. Hay dudas, pero también una terquedad noble que empuja. Este hito no promete seguridad: promete sentido. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es una señal: la Sombra no se queda quieta.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/122.jpeg"
+  },
+  {
+    "id": 123,
+    "acto": "Epílogo",
+    "titulo": "El derrumbe de Mordor",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2899,
+    "diaDeViaje": "Día 222",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "La tierra se resquebraja.",
+    "textoLargo": "Después de la tormenta, la calma tiene sabor a despedida. En El derrumbe de Mordor, todo parece demasiado quieto. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Desde aquí, la marcha se vuelve más seria, más interior. La compañía aprende a medir el peligro en señales pequeñas: una huella fresca, un cambio de viento, una luz fuera de lugar. Es una luz pequeña contra mucha noche.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/123.jpeg"
+  },
+  {
+    "id": 124,
+    "acto": "Epílogo",
+    "titulo": "Rescate por las Águilas",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2911,
+    "diaDeViaje": "Día 223",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Cuando ya no queda fuerza.",
+    "textoLargo": "Rescate por las Águilas no es solo un punto en el mapa: es un cambio de ritmo. El miedo no grita; se instala. Después de la tormenta, la calma tiene sabor a despedida. Un olor metálico, casi imperceptible, se cuela en la escena. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es un límite que se cruza por amor.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Águilas"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/124.jpeg"
+  },
+  {
+    "id": 125,
+    "acto": "Epílogo",
+    "titulo": "Curación en Minas Tirith",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2923,
+    "diaDeViaje": "Día 224",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Sanar no siempre es volver atrás.",
+    "textoLargo": "El hogar se reconoce… y también se descubre distinto. En Curación en Minas Tirith, el silencio se rompe con un pájaro que sale disparado. La esperanza aquí no es optimismo, es obstinación. Y así, el paso siguiente ya no será igual. No es una escena de grandes discursos; es una escena de pasos, miradas y decisiones silenciosas. Es un hilo de luz que se tensa.",
+    "acompañantes": [
+      "Frodo",
+      "Gandalf",
+      "Aragorn"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/125.jpeg"
+  },
+  {
+    "id": 126,
+    "acto": "Epílogo",
+    "titulo": "La coronación del Rey",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2935,
+    "diaDeViaje": "Día 225",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Un mundo renovado.",
+    "textoLargo": "La coronación del Rey suena a pausa, pero trae consecuencias. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. Las victorias reales suelen llegar mezcladas con melancolía. Un olor metálico, casi imperceptible, se cuela en la escena. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un lugar que no perdona distracciones.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Aragorn",
+      "Gandalf"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/126.jpeg"
+  },
+  {
+    "id": 127,
+    "acto": "Epílogo",
+    "titulo": "Días de descanso en Gondor",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2947,
+    "diaDeViaje": "Día 226",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "El tiempo no borra todo.",
+    "textoLargo": "Si el viaje tuviera una respiración, Días de descanso en Gondor sería una inhalación profunda. El hogar se reconoce… y también se descubre distinto. El silencio se rompe con un pájaro que sale disparado. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una muesca más en la paciencia.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/127.jpeg"
+  },
+  {
+    "id": 128,
+    "acto": "Epílogo",
+    "titulo": "El camino de regreso",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2959,
+    "diaDeViaje": "Día 227",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Volver no es desandar.",
+    "textoLargo": "El camino de regreso no es solo un punto en el mapa: es un cambio de ritmo. El hogar se reconoce… y también se descubre distinto. Se escucha agua a lo lejos, aunque no se ve. La esperanza aquí no es optimismo, es obstinación. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una lección sin maestro.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/128.jpeg"
+  },
+  {
+    "id": 129,
+    "acto": "Epílogo",
+    "titulo": "Lothlórien en silencio",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2971,
+    "diaDeViaje": "Día 228",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Lo que se desvanece.",
+    "textoLargo": "Lothlórien en silencio suena a pausa, pero trae consecuencias. Lo perdido no vuelve, pero lo vivido se queda. El suelo cruje bajo los pies como si protestara. La belleza aquí es un filo: consuela y, a la vez, te recuerda lo que no podrás conservar. Hay dudas, pero también una terquedad noble que empuja. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un límite que se cruza por amor.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Galadriel"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/129.jpeg"
+  },
+  {
+    "id": 130,
+    "acto": "Epílogo",
+    "titulo": "Rivendel, despedidas",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2983,
+    "diaDeViaje": "Día 229",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Un refugio que cambia.",
+    "textoLargo": "Las victorias reales suelen llegar mezcladas con melancolía. En Rivendel, despedidas, el aire sabe a tierra mojada. Sam se aferra a lo simple: comida, fuego, una promesa. Entre canciones élficas y relatos antiguos, el destino se decide alrededor de una mesa. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es una herida que enseña.",
+    "acompañantes": [
+      "Frodo",
+      "Bilbo",
+      "Gandalf"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 131,
+    "acto": "Epílogo",
+    "titulo": "Regreso a Bree",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 2995,
+    "diaDeViaje": "Día 230",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "La normalidad persiste.",
+    "textoLargo": "Regreso a Bree no es solo un punto en el mapa: es un cambio de ritmo. Frodo nota cómo la responsabilidad le cae en los hombros sin hacer ruido. El hogar se reconoce… y también se descubre distinto. Una posada puede ser refugio o trampa; aquí, las miradas pesan tanto como las palabras. Se escucha agua a lo lejos, aunque no se ve. El camino sigue, pero la mirada con la que se mira el camino ya es otra. Es un tramo donde la risa suena extraña.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/131.jpeg"
+  },
+  {
+    "id": 132,
+    "acto": "Epílogo",
+    "titulo": "La Comarca ocupada",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 3007,
+    "diaDeViaje": "Día 231",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "El hogar herido.",
+    "textoLargo": "En La Comarca ocupada se nota por primera vez que la historia ya está en marcha. Sam se aferra a lo simple: comida, fuego, una promesa. Después de la tormenta, la calma tiene sabor a despedida. Volver no siempre significa descansar: a veces hay que recuperar el hogar palmo a palmo. Las sombras son más largas de lo normal. En la Tierra Media, a veces sobrevivir es la forma más honesta de heroísmo. Es una señal: la Sombra no se queda quieta.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 133,
+    "acto": "Epílogo",
+    "titulo": "La limpieza de la Comarca",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 3019,
+    "diaDeViaje": "Día 232",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "Cuidar lo que se ama.",
+    "textoLargo": "En La limpieza de la Comarca, lo cotidiano y lo legendario se rozan sin pedir permiso. El hogar se reconoce… y también se descubre distinto. Un olor metálico, casi imperceptible, se cuela en la escena. Volver no siempre significa descansar: a veces hay que recuperar el hogar palmo a palmo. El miedo no grita; se instala. Desde aquí, la marcha se vuelve más seria, más interior. Es una calma que no se fía.",
+    "acompañantes": [
+      "Frodo",
+      "Sam",
+      "Merry",
+      "Pippin"
+    ],
+    "imagen": ""
+  },
+  {
+    "id": 134,
+    "acto": "Epílogo",
+    "titulo": "Derrota de Saruman",
+    "tipo": "narrativo",
+    "distanciaDesdeInicioKm": 3031,
+    "diaDeViaje": "Día 233",
+    "capitulo": "El Retorno del Rey",
+    "textoCorto": "El eco del mal.",
+    "textoLargo": "En torno a Derrota de Saruman se condensa una idea simple: seguir. El hogar se reconoce… y también se descubre distinto. Volver no siempre significa descansar: a veces hay que recuperar el hogar palmo a palmo. Hay dudas, pero también una terquedad noble que empuja. Todo parece demasiado quieto. Y así, el paso siguiente ya no será igual. Es un canto lejano que no se olvida.",
+    "acompañantes": [
+      "Frodo",
+      "Sam"
+    ],
+    "imagen": "/viaje-del-anillo/assets/images/actos/134.jpeg"
+  },
+  {
+  "id": 135,
+  "acto": "Epílogo",
+  "titulo": "Los Puertos Grises – Epílogo",
+  "tipo": "narrativo",
+  "distanciaDesdeInicioKm": 3043,
+  "diaDeViaje": "Día 234",
+  "capitulo": "El Retorno del Rey",
+  "textoCorto": "Una despedida necesaria.",
+  "textoLargo": "En los Puertos Grises, el viento del mar trajo a Frodo una paz que no había sentido desde hacía años.\nSam lo miraba con el corazón encogido, comprendiendo al fin que algunas heridas no podían curarse en la Comarca.\nGandalf habló con suavidad: \"No diré: no lloréis; pues no todas las lágrimas son amargas.\"\nFrodo abrazó a Sam por última vez y subió al barco. Mientras la nave se alejaba hacia el Oeste,\nel peso de su viaje se desvanecía como niebla al sol. Y en el horizonte,\ndonde la luz se volvía más clara, encontró por fin descanso.",
+  "acompañantes": [
+    "Frodo",
+    "Bilbo",
+    "Gandalf",
+    "Elrond",
+    "Galadriel"
+  ],
+  "imagen": "/viaje-del-anillo/assets/images/actos/135.jpeg"
+}
+
+
+]

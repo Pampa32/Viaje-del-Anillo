@@ -1,0 +1,21 @@
+# Secrets / config local
+/api/config.php
+/api/config.local.php
+.env
+.env.*
+
+# OS basura
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencias (por si algún día usas npm)
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
