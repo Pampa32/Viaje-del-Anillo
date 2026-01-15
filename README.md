@@ -61,6 +61,11 @@ Crea tu `api/config.php` copiando la plantilla y rellenando credenciales.
 
 ---
 
-## 📌 Demo
-Si tienes una demo online, pon aquí el enlace:
-- (pendiente)
+## 📲 Probar la app
+
+### Opción 1 — Android (APK)
+Descarga la última versión desde:
+👉 https://github.com/Pampa32/Viaje-del-Anillo/releases
+
+Activa “Permitir instalar apps de orígenes desconocidos” en tu móvil si es necesario.
+
