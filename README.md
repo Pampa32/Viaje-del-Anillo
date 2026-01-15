@@ -72,12 +72,20 @@ Activa “Permitir instalar apps de orígenes desconocidos” en tu móvil si es
 ---
 
 ## 📸 Capturas
-![Home](assets/images/screenshots/principal1.jpg)
-![Home](assets/images/screenshots/principal2.jpg)
-![Progress](assets/images/screenshots/progreso1.jpg)
-![Progress](assets/images/screenshots/progreso2.jpg)
-![Map](assets/images/screenshots/map.jpg)
 
+<p align="center">
+  <img src="assets/images/screenshots/principal1.jpg" width="260" alt="Home - vista 1">
+  <img src="assets/images/screenshots/principal2.jpg" width="260" alt="Home - vista 2">
+</p>
+
+<p align="center">
+  <img src="assets/images/screenshots/progreso1.jpg" width="260" alt="Progreso - vista 1">
+  <img src="assets/images/screenshots/progreso2.jpg" width="260" alt="Progreso - vista 2">
+</p>
+
+<p align="center">
+  <img src="assets/images/screenshots/map.jpg" width="300" alt="Mapa del viaje">
+</p>
 
 
 
