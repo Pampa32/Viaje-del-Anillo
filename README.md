@@ -2,22 +2,65 @@
 
 App web que convierte el viaje de Frodo por la Tierra Media en una experiencia interactiva basada en progreso (km/pasos), con mapa, hitos narrativos e imágenes por actos.
 
-## Características
+> Proyecto personal / fan project. No afiliado ni respaldado por los titulares de derechos.
+
+---
+
+## ✨ Características
 - Mapa interactivo con recorrido y marcadores
-- Progreso del viaje y sistema de hitos
-- Integración con backend PHP + MySQL
+- Progreso del viaje + sistema de hitos
+- Backend PHP + MySQL (API sencilla)
 - Imágenes por acto / ambientación dinámica
 
-## Requisitos
+---
+
+## ✅ Requisitos
 - PHP (XAMPP recomendado)
 - MySQL / MariaDB
 - Servidor local (Apache)
 
-## Instalación local (XAMPP)
-1. Copia la carpeta del proyecto dentro de `htdocs`
-2. Importa la base de datos usando `api/schema.sql`
-3. Copia `api/config.example.php` a `api/config.php` y rellena credenciales
-4. Abre el proyecto en el navegador: `http://localhost/Viaje_del_anillo/`
+---
 
-## Notas de seguridad
-- `api/config.php` no se incluye en el repositorio (contiene credenciales).
+## 🚀 Instalación local (XAMPP)
+1. Copia esta carpeta dentro de `htdocs`:
+   - `C:\xampp\htdocs\Viaje_del_anillo`
+2. Crea una base de datos en phpMyAdmin (por ejemplo `viaje_del_anillo`)
+3. Importa el esquema:
+   - `api/schema.sql`  
+   (Opcional) `api/migration_steps.sql`
+4. Configura credenciales:
+   - Copia `api/config.example.php` → `api/config.php`
+   - Rellena `host`, `db`, `user`, `pass`, `charset`
+5. Abre en el navegador:
+   - `http://localhost/Viaje_del_anillo/`
+
+---
+
+## ⚙️ Configuración (API)
+Este repo incluye una plantilla:
+
+- `api/config.example.php` ✅ (plantilla)
+- `api/config.php` ❌ (local, NO se sube al repo)
+
+Crea tu `api/config.php` copiando la plantilla y rellenando credenciales.
+
+---
+
+## 🧱 Estructura del proyecto
+- `/api` endpoints PHP (estado, auth, sync, etc.)
+- `/data` JSON de hitos / contenido
+- `/assets` imágenes y recursos
+- `/js` lógica de frontend
+- `/css` estilos
+
+---
+
+## 🔒 Notas de seguridad
+- `api/config.php` NO se incluye en el repositorio (contiene credenciales).
+- Usa `api/config.example.php` como base.
+
+---
+
+## 📌 Demo
+Si tienes una demo online, pon aquí el enlace:
+- (pendiente)
