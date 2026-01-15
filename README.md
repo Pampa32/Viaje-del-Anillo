@@ -61,15 +61,6 @@ Crea tu `api/config.php` copiando la plantilla y rellenando credenciales.
 
 ---
 
-## 📸 Capturas
-![Home](assets/images/screenshots/principal1.jpg)
-![Home](assets/images/screenshots/principal2.jpg)
-![Progress](assets/images/screenshots/progreso1.jpg)
-![Progress](assets/images/screenshots/progreso2.jpg)
-![Map](assets/images/screenshots/map.jpg)
-
----
-
 ## 📲 Probar la app
 
 ### Opción 1 — Android (APK)
@@ -77,4 +68,16 @@ Descarga la última versión desde:
 👉 https://github.com/Pampa32/Viaje-del-Anillo/releases
 
 Activa “Permitir instalar apps de orígenes desconocidos” en tu móvil si es necesario.
+
+---
+
+## 📸 Capturas
+![Home](assets/images/screenshots/principal1.jpg)
+![Home](assets/images/screenshots/principal2.jpg)
+![Progress](assets/images/screenshots/progreso1.jpg)
+![Progress](assets/images/screenshots/progreso2.jpg)
+![Map](assets/images/screenshots/map.jpg)
+
+
+
 
